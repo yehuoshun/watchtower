@@ -1,0 +1,12 @@
+{
+  "targets": [
+    {
+      "id": "my-page",
+      "name": "要监控的页面",
+      "type": "html",
+      "url": "https://example.com/page",
+      "selector": "main",
+      "enabled": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "targets": [
+    {
+      "id": "apisou-gongyi",
+      "name": "API搜 · 公益站点（最新）",
+      "type": "html",
+      "url": "https://apisou.com/?type=%E5%85%AC%E7%9B%8A&sort=new",
+      "selector": "section.board",
+      "enabled": true
+    }
+  ]
+}
