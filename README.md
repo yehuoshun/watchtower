@@ -1,5 +1,7 @@
 # Watchtower
 
+> **已并入 `my-cron`**：定时检查由 `yehuoshun/my-cron` 的 `watchtower` 任务接管，本仓库不再启用 CI 定时任务，也**不要重复并入**。并入记录见 `my-cron` 仓库 `docs/watchtower.md`。
+
 每天北京时间 **10:00** 检查一次指定网页，**页面内容有变化就发钉钉机器人消息**。
 
 - 纯 GitHub Actions 运行，不需要服务器
